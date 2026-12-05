@@ -739,7 +739,7 @@ export default function EmployeeTaskPage() {
     );
 
     router.replace(
-      "/employee/login"
+      "/login"
     );
   };
 

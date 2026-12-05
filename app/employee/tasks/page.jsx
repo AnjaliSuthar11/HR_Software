@@ -21,7 +21,7 @@ export default function EmployeeTasksPage() {
     );
 
     router.replace(
-      "/employee/login"
+      "/login"
     );
   };
 

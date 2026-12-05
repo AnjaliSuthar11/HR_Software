@@ -1,10 +1,19 @@
 "use client";
 
 import { useSearch } from "@/context/SearchContext";
-import { Bell, Search } from "lucide-react";
+import { ArrowBigLeft, ArrowDownLeft, ArrowLeft, Bell, Search } from "lucide-react";
+import { useRouter } from "next/navigation";
+
 
 export default function Header() {
   const {search,setSearch} = useSearch("")
+    const router = useRouter();
+   const handleLogout = () => {
+    localStorage.removeItem("HRLoggedIn");
+    localStorage.removeItem("HRId");
+
+    router.replace("/login");
+  };
   return (
     <header className="h-20 bg-white border-b flex items-center justify-between px-8">
 
@@ -39,9 +48,11 @@ export default function Header() {
 
         </button>
 
-        <div className="w-11 h-11 rounded-full bg-blue-600 text-white flex justify-center items-center font-semibold">
-          HR
-        </div>
+
+        <button onClick={handleLogout} className="w-25 h-11 rounded-2xl bg-blue-600 text-white flex justify-center items-center font-semibold gap-1">
+           <ArrowLeft size={15}/>
+      Logout
+        </button>
 
       </div>
 

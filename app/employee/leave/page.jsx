@@ -106,7 +106,7 @@ export default function EmployeeLeavePage() {
     );
 
     router.replace(
-      "/employee/login"
+      "/login"
     );
   };
 

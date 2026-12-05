@@ -40,7 +40,7 @@ export default function EmployeeAttendancePage() {
     localStorage.removeItem("employeeId");
     localStorage.removeItem("employeeData");
 
-    router.replace("/employee/login");
+    router.replace("/login");
   };
 
   if (loading || !employee) {

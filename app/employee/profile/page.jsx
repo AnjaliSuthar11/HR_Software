@@ -82,7 +82,7 @@ export default function EmployeeProfilePage() {
     );
 
     router.replace(
-      "/employee/login"
+      "/login"
     );
   };
 

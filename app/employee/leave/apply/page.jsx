@@ -173,7 +173,7 @@ export default function ApplyLeavePage() {
 
     localStorage.removeItem("employeeData");
 
-    router.replace("/employee/login");
+    router.replace("/login");
   };
 
   if (!employee) {

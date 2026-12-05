@@ -13,7 +13,7 @@ const hrId = localStorage.getItem("HRId");
 
 
 if (loggedIn !== "true" || !hrId) {
-  router.replace("/HR/login");
+  router.replace("/login");
   return;
 }
 

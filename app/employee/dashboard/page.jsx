@@ -205,7 +205,7 @@ export default function EmployeeDashboardPage() {
     localStorage.removeItem("employeeId");
     localStorage.removeItem("employeeData");
 
-    router.replace("/employee/login");
+    router.replace("/login");
   };
 
   // ==================================================
