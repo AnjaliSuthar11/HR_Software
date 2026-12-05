@@ -892,7 +892,7 @@ registrationDate: getTodayDateInput(),
 
                 </div>
 
-              
+              {/*  on 26th november - added more dropdown at candidate form at source application/refrence*/}
                <div>
   <label className="block mb-2 font-medium">
    Source of Application *
